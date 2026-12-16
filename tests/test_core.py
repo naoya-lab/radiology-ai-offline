@@ -14,7 +14,7 @@ class Fake:
 
 class CoreTests(unittest.TestCase):
     def test_local_request(self):
-        self.assertEqual(answer("MRI", "local:14b", Fake()), "test")
+        self.assertEqual(answer("MRI", "local:14b", Fake(), []), "test\n\n登録資料の一致なし。根拠未確認。")
     def test_cloud_rejected(self):
         with self.assertRaises(ValueError):
             answer("MRI", "model-cloud", Fake())
