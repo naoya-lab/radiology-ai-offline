@@ -1,0 +1,36 @@
+[
+  {
+    "id": "ct-tg233",
+    "title": "CTタスクベース画質評価",
+    "summary": "非線形再構成では解像特性やノイズ特性が対象に依存するため、CNRのみで検出能を評価するのは不十分な場合がある。TTF、NPS、検出対象の形状・サイズ・コントラストを定義して観察者モデルに基づく評価を行う。",
+    "keywords": [
+      "CT",
+      "TTF",
+      "NPS",
+      "CNR",
+      "検出能",
+      "タスクベース",
+      "逐次近似"
+    ],
+    "source": "https://doi.org/10.1002/mp.13763",
+    "limitations": "局所的な準線形性・定常性の仮定が必要。観察者モデルの結果は臨床診断精度を直接保証しない。",
+    "checked": "2026-12-17",
+    "year": 2019
+  },
+  {
+    "id": "ct-npw",
+    "title": "NPW観察者モデル",
+    "summary": "AAPM TG233の式10では、A=|Wtask|² TTF² とすると d′²=(∫A df)²/∫(A NPS)df。積分は二次元空間周波数上で行う。",
+    "keywords": [
+      "NPW",
+      "d′",
+      "d'",
+      "検出能指数",
+      "観察者モデル"
+    ],
+    "source": "https://www.aapm.org/pubs/reports/RPT_233.pdf#page=33",
+    "limitations": "NPWとprewhitening観察者モデルの式は異なる。タスクと測定条件を揃えて比較する。",
+    "checked": "2026-12-17",
+    "year": 2019
+  }
+]
