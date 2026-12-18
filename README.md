@@ -6,3 +6,6 @@ Ollamaでモデルを事前取得し、~/.ollama/server.json の disable_ollama_
 `python3 radiology_ai.py --model <installed-model>`
 `python3 -m unittest discover -s tests -v`
 知識検索はキーワード方式の試作。引用の正しさは未検証。
+
+## テスト結果（2026-12-19）
+隔離Linux環境でGitHubの対象6ファイルのblob SHA一致を確認し、単体テスト10件成功。実モデル・Mac実機の検証ではない。Ollamaのクラウド無効化は https://docs.ollama.com/faq を参照し、再起動後ログを確認する。
