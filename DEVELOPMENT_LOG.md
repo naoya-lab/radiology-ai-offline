@@ -3,3 +3,6 @@
 
 # 2026-12-17
 TG233に基づく2件の知識、NFKC日本語キーワード検索、回答への参照資料追加と一致なし表示を実装。テスト5件追加、既存テスト1件修正。テスト実行・Mac実測は未完了。Ollamaクラウド無効化手順をREADMEに追記。インストール済みモデル照合は未実装。参考 https://doi.org/10.1002/mp.13763
+
+# 2026-12-19
+GitHubから取得したPython 5ファイルとknowledge.jsonを隔離Linux環境に再現し、全6ファイルのGit blob SHA一致を確認。python -m unittest discover -s tests -v: 10件成功、失敗0（0.012秒）。直接cloneはDNS制限で不可。Ollama実機推論・Mac・ネット切断試験は未実施。公式FAQ https://docs.ollama.com/faq を確認。クラウド無効化設定とログ確認が必要。知識追加なし。
