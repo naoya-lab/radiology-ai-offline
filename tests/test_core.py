@@ -8,6 +8,9 @@ from radiology_ai import answer, save, NoRedirect
 
 class Fake:
     def open(self, request, timeout):
+        if request.full_url.endswith("/api/tags"):
+            assert request.data is None
+            return io.BytesIO(b'{"models":[{"name":"local:14b"}]}')
         assert request.full_url == "http://127.0.0.1:11434/api/chat"
         assert json.loads(request.data)["stream"] is False
         return io.BytesIO(b'{"message":{"content":"test"}}')
