@@ -12,3 +12,5 @@ Ollamaでモデルを事前取得し、~/.ollama/server.json の disable_ollama_
 
 ## 構成
 [設計](docs/ARCHITECTURE.md)・[開発ルール](AGENTS.md)。実装は app/、公開知識は knowledge/、テストは tests/。従来のCLIを維持。
+
+2026-12-21: 隔離Linuxで整理後の単体テスト11件成功（0.010秒）。主要11ファイルのblob SHA一致、構文コンパイル、旧・新CLI --help、互換import、分野横断JSON読込、重複ID拒否、履歴追記・0600権限、模擬RAG回答への出典添付を確認。直接cloneはDNS制限。Mac実機・実モデル・ネット切断・医学回答精度は未検証。
