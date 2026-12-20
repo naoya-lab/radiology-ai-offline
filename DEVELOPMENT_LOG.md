@@ -6,3 +6,6 @@ TG233に基づく2件の知識、NFKC日本語キーワード検索、回答へ�
 
 # 2026-12-19
 GitHubから取得したPython 5ファイルとknowledge.jsonを隔離Linux環境に再現し、全6ファイルのGit blob SHA一致を確認。python -m unittest discover -s tests -v: 10件成功、失敗0（0.012秒）。直接cloneはDNS制限で不可。Ollama実機推論・Mac・ネット切断試験は未実施。公式FAQ https://docs.ollama.com/faq を確認。クラウド無効化設定とログ確認が必要。知識追加なし。
+
+# 2026-12-21 構成整理
+モデル接続、回答制御、記憶、検索、CLIを分離。知識をCTフォルダへ移動。互換入口を維持。作業ブランチで検証予定。

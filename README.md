@@ -9,3 +9,6 @@ Ollamaでモデルを事前取得し、~/.ollama/server.json の disable_ollama_
 
 ## テスト結果（2026-12-19）
 隔離Linux環境でGitHubの対象6ファイルのblob SHA一致を確認し、単体テスト10件成功。実モデル・Mac実機の検証ではない。Ollamaのクラウド無効化は https://docs.ollama.com/faq を参照し、再起動後ログを確認する。
+
+## 構成
+[設計](docs/ARCHITECTURE.md)・[開発ルール](AGENTS.md)。実装は app/、公開知識は knowledge/、テストは tests/。従来のCLIを維持。
