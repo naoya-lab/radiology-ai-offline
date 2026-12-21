@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Radiology knowledge v1",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "title",
+      "summary",
+      "keywords",
+      "source",
+      "limitations",
+      "checked"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "title": {
+        "type": "string",
+        "minLength": 1
+      },
+      "summary": {
+        "type": "string",
+        "minLength": 1
+      },
+      "keywords": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "source": {
+        "type": "string",
+        "pattern": "^https://"
+      },
+      "limitations": {
+        "type": "string",
+        "minLength": 1
+      },
+      "checked": {
+        "type": "string",
+        "format": "date"
+      },
+      "year": {
+        "type": "integer"
+      },
+      "domain": {
+        "enum": [
+          "ct",
+          "mri",
+          "xray",
+          "mammography",
+          "pediatric",
+          "physics",
+          "anatomy",
+          "research",
+          "safety",
+          "other"
+        ]
+      },
+      "kind": {
+        "enum": [
+          "clinical_protocol",
+          "physics",
+          "research_method",
+          "safety",
+          "anatomy",
+          "reference"
+        ]
+      },
+      "applicability": {
+        "type": "string"
+      },
+      "license": {
+        "type": "string"
+      },
+      "doi": {
+        "type": "string"
+      },
+      "clinical": {
+        "type": "object",
+        "properties": {
+          "positioning": {
+            "type": "string"
+          },
+          "coverage": {
+            "type": "string"
+          },
+          "parameters": {
+            "type": "string"
+          },
+          "quality_criteria": {
+            "type": "string"
+          },
+          "safety": {
+            "type": "string"
+          }
+        }
+      },
+      "research": {
+        "type": "object",
+        "properties": {
+          "method": {
+            "type": "string"
+          },
+          "assumptions": {
+            "type": "string"
+          },
+          "units": {
+            "type": "string"
+          },
+          "validation": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

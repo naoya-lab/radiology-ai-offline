@@ -6,3 +6,5 @@ knowledge/ は公開可能な分野別JSON。IDは全分野で一意、出典・
 患者情報、実DICOM、個人履歴、モデル重み、秘密情報をコミット・外部送信しない。外部APIは明示同意なしに使わない。クラウド無効化と実機切断試験が必要。
 変更前後に python3 -m unittest discover -s tests -v を実行し、結果を記録。未実行は未検証と明記。大規模変更は別ブランチ、有料・破壊的・重大仕様変更は承認を求める。
 README、ROADMAP、NEXT_TASK、DEVELOPMENT_LOG を整合させる。未実装のフォルダは必要時に追加する。
+
+新規知識は docs/KNOWLEDGE.md と schemas/knowledge-v1.schema.json に従う。評価は evaluation/ に分離。臨床撮影と研究助手を同等に優先し、未実装の空フォルダは作らない。

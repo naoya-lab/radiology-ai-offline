@@ -16,3 +16,5 @@ Ollamaでモデルを事前取得し、~/.ollama/server.json の disable_ollama_
 2026-12-21: 隔離Linuxで整理後の単体テスト11件成功（0.010秒）。主要11ファイルのblob SHA一致、構文コンパイル、旧・新CLI --help、互換import、分野横断JSON読込、重複ID拒否、履歴追記・0600権限、模擬RAG回答への出典添付を確認。直接cloneはDNS制限。Mac実機・実モデル・ネット切断・医学回答精度は未検証。
 
 2026-12-22: Python 3.11 CI設定を追加。標準ライブラリのみ、読み取り権限、5分制限、公開コードと合成テストのみ。実行結果は未確認。参考 https://docs.github.com/en/actions/tutorials/build-and-test-code/python
+
+知識規格: [KNOWLEDGE](docs/KNOWLEDGE.md)、[JSON Schema](schemas/knowledge-v1.schema.json)、[独立評価](evaluation/README.md)。
