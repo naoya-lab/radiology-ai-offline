@@ -8,3 +8,5 @@ knowledge/ は公開可能な分野別JSON。IDは全分野で一意、出典・
 README、ROADMAP、NEXT_TASK、DEVELOPMENT_LOG を整合させる。未実装のフォルダは必要時に追加する。
 
 新規知識は docs/KNOWLEDGE.md と schemas/knowledge-v1.schema.json に従う。評価は evaluation/ に分離。臨床撮影と研究助手を同等に優先し、未実装の空フォルダは作らない。
+
+2026-12-22: M1・8GBを優先。知識必須項目、日付、HTTPS出典、空検索語、ID重複の軽量実行時検証と単体テストを作業ブランチに追加。完全なJSON Schema検証・意味重複検出・実機試験は未実施。CI結果確認後に統合する。
