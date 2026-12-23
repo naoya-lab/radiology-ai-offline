@@ -3,6 +3,7 @@ import json
 import re
 import unicodedata
 from pathlib import Path
+from .validation import validate
 
 def normalize(value):
     return unicodedata.normalize("NFKC", value).casefold()
@@ -17,17 +18,7 @@ def load(path=None):
         if not isinstance(batch, list):
             raise ValueError("Expected knowledge list")
         records.extend(batch)
-    seen = set()
-    for r in records:
-        for key in ("id", "title", "summary", "source", "limitations", "checked"):
-            if not isinstance(r.get(key), str) or not r[key].strip():
-                raise ValueError("Missing field: " + key)
-        if r["id"] in seen or not r["source"].startswith("https://"):
-            raise ValueError("Invalid ID or source")
-        seen.add(r["id"])
-        if not isinstance(r.get("keywords"), list) or not all(isinstance(k, str) and k.strip() for k in r["keywords"]):
-            raise ValueError("Invalid keywords")
-    return records
+    return validate(records)
 
 def search(question, records, limit=3):
     q = normalize(question)

@@ -18,3 +18,5 @@ Ollamaでモデルを事前取得し、~/.ollama/server.json の disable_ollama_
 2026-12-22: Python 3.11 CI設定を追加。標準ライブラリのみ、読み取り権限、5分制限、公開コードと合成テストのみ。実行結果は未確認。参考 https://docs.github.com/en/actions/tutorials/build-and-test-code/python
 
 知識規格: [KNOWLEDGE](docs/KNOWLEDGE.md)、[JSON Schema](schemas/knowledge-v1.schema.json)、[独立評価](evaluation/README.md)。
+
+2026-12-22: M1・8GBを優先。知識必須項目、日付、HTTPS出典、空検索語、ID重複の軽量実行時検証と単体テストを作業ブランチに追加。完全なJSON Schema検証・意味重複検出・実機試験は未実施。CI結果確認後に統合する。

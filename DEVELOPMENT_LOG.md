@@ -15,3 +15,5 @@ GitHubから取得したPython 5ファイルとknowledge.jsonを隔離Linux環�
 2026-12-22: Python 3.11 CI設定を追加。標準ライブラリのみ、読み取り権限、5分制限、公開コードと合成テストのみ。実行結果は未確認。参考 https://docs.github.com/en/actions/tutorials/build-and-test-code/python
 
 2026-12-22: 知識v1 JSON Schema、収録規則、独立評価方針、将来の責任分離を追加。既存コードと知識は変更しない。実行時スキーマ検証とテストは未実施。
+
+2026-12-22: M1・8GBを優先。知識必須項目、日付、HTTPS出典、空検索語、ID重複の軽量実行時検証と単体テストを作業ブランチに追加。完全なJSON Schema検証・意味重複検出・実機試験は未実施。CI結果確認後に統合する。
