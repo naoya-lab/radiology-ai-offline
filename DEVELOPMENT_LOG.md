@@ -19,3 +19,5 @@ GitHubから取得したPython 5ファイルとknowledge.jsonを隔離Linux環�
 2026-12-22: M1・8GBを優先。知識必須項目、日付、HTTPS出典、空検索語、ID重複の軽量実行時検証と単体テストを作業ブランチに追加。完全なJSON Schema検証・意味重複検出・実機試験は未実施。CI結果確認後に統合する。
 
 2026-12-25: 知識検証のmain統合後CI #4成功（https://github.com/naoya-lab/radiology-ai-offline/actions/runs/51432277989）。独立検索評価器を作業ブランチに追加。Recall@k、MRR@k、正解なし質問の検索棄権率を分離。新規テスト5件はCI確認待ち。医学的妥当性・実機性能は未検証。
+
+2026-12-26: 検索評価器PR #2のCI #5成功、main統合 9f43e05。CT既存2件に対する探索的評価8問（正解あり5、なし3）を追加。既存知識を参照して作成したため独立した外部検証ではない。Python実行結果は未確認。知識追加後は正解IDを再評価する。実行: `python3 -m evaluation.retrieval evaluation/ct_baseline.json --k 3`。

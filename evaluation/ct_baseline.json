@@ -1,0 +1,45 @@
+[
+  {
+    "question": "CTの非線形再構成でCNRだけでは不十分な理由は？",
+    "expected_ids": [
+      "ct-tg233"
+    ]
+  },
+  {
+    "question": "TTFとNPSを用いるタスクベース画質評価とは？",
+    "expected_ids": [
+      "ct-tg233"
+    ]
+  },
+  {
+    "question": "NPW観察者モデルの積分式は？",
+    "expected_ids": [
+      "ct-npw"
+    ]
+  },
+  {
+    "question": "検出能指数を使ったCTの画質評価とNPWの式を説明して",
+    "expected_ids": [
+      "ct-tg233",
+      "ct-npw"
+    ]
+  },
+  {
+    "question": "非線形再構成で病変の見つけやすさを評価する方法は？",
+    "expected_ids": [
+      "ct-tg233"
+    ]
+  },
+  {
+    "question": "MRIの脂肪抑制の原理は？",
+    "expected_ids": []
+  },
+  {
+    "question": "胸部正面撮影の中心線は？",
+    "expected_ids": []
+  },
+  {
+    "question": "CTの造影剤注入速度は？",
+    "expected_ids": []
+  }
+]
